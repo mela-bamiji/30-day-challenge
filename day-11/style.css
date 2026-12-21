@@ -1,0 +1,18 @@
+body {
+    color: navy;
+    font-family: Georgia, serif;
+    border: 3px solid black;
+}
+
+#title { color: red; } 
+.heading { color: green; }
+h1 { color: blue; } 
+
+/*
+My 5 selector specificity scores (inline, ID, class, element):
+1. ul li a                 -> 0,0,0,3
+2. .nav .link              -> 0,0,2,0
+3. section.card p          -> 0,0,1,2
+4. #header .menu-item a    -> 0,1,1,1
+5. main#content > div.box  -> 0,1,1,2
+*/

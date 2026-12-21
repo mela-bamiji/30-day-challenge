@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mela Bamiji">
+    <meta name="description" content="CSS Positioning: static, relative, absolute, fixed, sticky, and z-index">
+    <title>Day 14 | CSS Positioning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <nav class="navbar">
+        <a href="#practice">Practice</a>
+        <a href="#card-demo">Card</a>
+        <a href="#overlap-demo">Overlap</a>
+    </nav>
+
+    <!-- ================================== -->
+    <section id="practice" class="tall-section">
+        <h2>Relative Practice</h2>
+        <div class="practice-box">Moved box</div>
+        <p>Normal text below the box stays in its original flow spot.</p>
+    </section>
+
+    <!-- ================================== -->
+    <section id="card-demo" class="tall-section">
+        <h2>Card Badge</h2>
+        <div class="card">
+            <span class="badge">New</span>
+            <h3>Project Card</h3>
+            <p>The badge anchors to the top-right corner of this card.</p>
+        </div>
+    </section>
+
+    <!-- ================================== -->
+    <section id="overlap-demo" class="tall-section">
+        <h2>z-index Overlap</h2>
+        <div class="overlap-stage">
+            <div class="box box-back">Back Box</div>
+            <div class="box box-front">Front Box</div>
+        </div>
+    </section>
+
+    <a href="#top" class="back-to-top">Top</a>
+</body>
+</html>

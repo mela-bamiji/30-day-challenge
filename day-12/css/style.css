@@ -204,6 +204,28 @@ header a {
     font-weight: 600;
 }
 
-/* section {
-    background-color: white;
-} */
+/* Day 16: photo gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-auto-flow: dense;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+/* Day 16: photo gallery image */
+.gallery img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #d5dceb;
+}
+
+/* For phones narrower than 520px, .featured drops back to column 1 so the gallery never overflows horizontally */
+@media (min-width: 520px) {
+    .gallery .featured {
+        grid-column: span 2;
+    }
+}

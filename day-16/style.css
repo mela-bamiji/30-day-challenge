@@ -1,0 +1,37 @@
+/* turn gallery class into a grid container with three equal fractional columns (1fr) */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+/* Add sizing rules so mismatched photo shapes do not stretch or leave uneven rows */
+.gallery img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* style the image that has class="featured" */
+.gallery .featured {
+    grid-column: span 2;
+}
+
+.page {
+    display: grid;
+    min-height: 100vh;
+    gap: 16px;
+    align-content: start;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas: 
+       "header header"
+       "main aside"
+       "footer footer";
+}
+
+.page header { grid-area: header; }
+.page main   { grid-area: main; }
+.page aside  { grid-area: aside; }
+.page footer { grid-area: footer;}

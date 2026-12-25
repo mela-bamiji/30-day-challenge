@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Mela Bamiji">
+  <meta name="description" content="Landing page for Zuma Grill & Restaurants">
+  <title>Zuma Grill & Restaurants | Smoky Suya, Charcoal Plates in Gwarimpa</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header section -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#hero">Zuma Grill & Restaurants</a>
+      <ul class="nav-links">
+        <li><a class="nav-link" href="#menu">Menu</a></li>
+        <li><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main body -->
+  <main>
+    <!-- hero section -->
+    <section class="hero" id="hero">
+      <div class="hero-content container">
+        <h1 class="hero-title">WOOD-FRIED SUYA AND SLOW-GRILLED PLATES, SERVED HOT NIGHTLY.</h1>
+        <p class="hero-text">Freshly spiced beef, grilled catfish, and roasted plantain off
+           3rd Avenue in Gwarimpa.
+        </p>
+        <a class="btn btn-primary" href="#contact">Reserve a Table</a>
+      </div>
+    </section>
+
+    <!-- Menu section -->
+    <section class="section-container" id="menu">
+      <h2 class="section-title">House Favorites</h2>
+      <div class="card-row">
+        <article class="card">
+          <h3 class="card-title">Yaji Beef Suya</h3>
+          <p class="card-text">Thin-sliced sirolin coated in toasted peanut-ginger yaji, charred over hardwood coals.</p>
+          <p class="card-price">NGN 6,500.00</p>
+        </article>
+
+        <article class="card">
+          <h3 class="card-title">Point-and-Kill Catfish</h3>
+          <p class="card-text">Whole fresh catfish marinated in scent leaf and pepper sauce, served with bole and colesaw.</p>
+          <p class="card-price">NGN 14,000.00</p>
+        </article>
+        
+        <article class="card">
+          <h3 class="card-title">Peppered Asun Platter</h3>
+          <p class="card-text">Smoky chopped goat meat tossed with habanero, sweet ball peppers, and red onions.</p>
+          <p class="card-price">NGN 8,500.00</p>
+        </article>
+      </div>
+
+        <!-- Gallery section -->
+        <section class="section container" id="gallery">
+          <div class="gallery-grid">
+            <img class="gallery-item" src="images/gallery-1.jpg" width="300" height="300" alt="Spiced beef skewers served in ceramic plate">
+            <img class="gallery-item" src="images/gallery-2.jpeg" width="300" height="300" alt="Grilled catfish served in aluminum foil.">
+            <img class="gallery-item" src="images/gallery-3.jpeg" width="300" height="300" alt="Chopped goat meat served with red onions.">
+            <img class="gallery-item" src="images/gallery-4.jpeg" width="300" height="300" alt="Jollof rice served with big chicken thighs.">
+            <img class="gallery-item" src="images/gallery-5.jpeg" width="300" height="300" alt="Egusi soup served with swallow.">
+            <img class="gallery-item" src="images/gallery-6.jpeg" width="300" height="300" alt="Fried rice served with fried chicken.">
+          </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="section container" id="contact">
+          <h2 class="section-title">Reserve A Table</h2>
+          <form action="#" class="contact-form" method="post">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name*</label><br>
+              <input class="form-input" type="text" name="name" id="name" placeholder="Adaeze Okafor" required>
+            </div>
+            <br>
+       
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address*</label><br>
+              <input class="form-input" type="email" name="email" id="email" placeholder="adaeze@example.com" required>
+            </div>
+            <br>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Order or Booking Details</label><br>
+              <textarea class="form-input form-textarea" id="message" rows="6" placeholder="Table for 4 on Saturday at 7:30 PM" required></textarea>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Book Now!</button>
+          </form>
+        </section>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-text">Zuma Grill & Restaurants</p>
+      <p class="footer-text">3rd Avenue, Gwarimpa, Abuja.</p>
+      <p class="footer-text">&copy; 2026. All rights reserved</p>
+    </div>
+  </footer>
+</body>
+</html>

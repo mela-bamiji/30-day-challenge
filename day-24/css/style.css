@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 2rem;
+    transition: background-color 0.2s ease;
+}
+
+.highlight {
+    color: teal;
+    background-color: #e6f4f4;
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+}
+
+.mood-calm {
+    background-color: #dff3ea;
+}
+
+.mood-bright {
+    background-color: #fff4cc;
+}
+
+.mood-focus {
+    background-color: #e3ecff;
+}

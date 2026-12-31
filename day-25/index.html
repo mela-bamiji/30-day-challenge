@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mela Bamiji">
+    <meta name="description" content="Day 25 Challenge - Events and Form Handling">
+    <link rel="icon" href="data:,">  <!-- A placeholder to get rid of the errors in the console-->
+    <title>Day 25 | Events and Form Handling</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <h1 id="counter-heading">Click Counter</h1>
+            <p id="count-display">0</p>
+            <div class="buttons">
+                <button id="add-btn" type="button">Add</button>
+                <button id="subtract-btn" type="button">Subtract</button>
+                <button id="reset-btn" type="button">Reset</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Live Greeting</h2>
+            <label for="preview-name">Type your name</label>
+            <input id="preview-name" type="text" placeholder="Your name..." />
+            <p id="greeting-preview">Hello, !</p>
+        </section>
+
+        <section class="card">
+            <h2>Sign Up</h2>
+            <form id="signup-form" novalidate>
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Ada Lovelace" />
+                <br>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="ada@example.com" />
+                <br><br>
+
+                <button type="submit">Sign Up</button>
+            </form>
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <!-- Link JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

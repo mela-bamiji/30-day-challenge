@@ -1,0 +1,182 @@
+/* Basic reset so padding/borders don't break widths */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f3f4f6;
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem 1rem;
+}
+
+/* Main card container */
+.app-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1.25rem;
+    gap: 0.5rem;
+}
+
+.app-header h1 {
+    font-size: 1.5rem;
+}
+
+.task-counter {
+    font-size: 0.9rem;
+    color: #4b5563;
+    font-weight: 500;
+}
+
+/* Accessible hidden label */
+.visually-hidden {
+    position:absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+/* Form layout */
+.todo-form {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.todo-form input {
+    flex: 1;
+    padding: 0.65rem 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+.todo-form input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+#add-btn {
+    padding: 0.65rem 1.1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Validation error text */
+.error-message {
+    color: #d01111;
+    font-size: 0.875rem;
+    min-height: 1.25rem;
+    margin: 0.5rem 0 0.75rem;
+}
+
+/* Task list and items (created by JavaScript) */
+.task-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 0.75rem;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.task-text {
+    flex: 1;
+    word-break: break-word;
+}
+
+/* Applied by JavaScript via classList when marked done */
+.task-item.completed .task-text {
+    color: #d50707;
+    text-decoration: line-through; 
+}
+
+/* Prevents Undo/Done/Delete buttons from inheriting a strike through */
+.task-list .task-item.completed .task-actions button,
+.task-list .task-item.completed .btn-done,
+.task-list .task-item.completed .btn-delete {
+    text-decoration: none;
+}
+
+.task-actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.btn-done, .btn-delete {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.85rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.btn-delete {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+.btn-done:hover, .btn-delete:hover {
+    opacity: 0.85;
+}
+
+/* Responsive tweaks for small phones (375px and below) */
+@media (max-width: 400px) {
+    body {
+        padding: 1rem 0.75rem;
+    }
+
+    .app-card {
+        padding: 1.1rem;
+    }
+
+    .app-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .todo-form {
+        flex-direction: column;
+    }
+
+    #add-btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mela Bamiji">
+    <meta name="description" content="Day 26 | JavaScript Mini-Project that creates a To-Do list web app using HTML, CSS, and JavaScript">
+    <link rel="icon" href="data:,">  <!-- A placeholder to get rid of the errors in the console-->
+    <link rel="stylesheet" href="css/style.css">
+    <title>To-Do List</title>
+</head>
+<body>
+    <main class="app-card">
+        <header class="app-header">
+            <h1>My To-Do List</h1>
+            <p id="task-counter" class="task-counter">0 Tasks left.</p>
+        </header>
+
+        <!-- form -->
+        <form id="todo-form" class="todo-form" novalidate>
+            <label for="task-input" class="visually-hidden">New Task:</label><br>
+            <input type="text" id="task-input" placeholder="What needs to be done?" autocomplete="off">
+            <br><br>
+
+            <button type="submit" id="add-btn">Add Task</button>
+        </form>
+
+        <!-- Error message -->
+        <p id="error-message" class="error-message" role="alert" aria-live="polite"></p>
+
+        <ul id="task-list" class="task-list">
+            <!-- JavaScript will render task items here -->
+        </ul>
+    </main>
+
+    <!-- Link JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
